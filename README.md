@@ -5,6 +5,12 @@
   <img src="images/banner-light.png" width="100%" alt="Cosmin Chirila. I build software all the way down, from the window to the database: games, desktop apps, interfaces, AI agents and servers.">
 </picture>
 
+<p>
+  <a href="https://www.linkedin.com/in/cosmin-chirila-5b5341258"><picture><source media="(prefers-color-scheme: dark)" srcset="images/link-linkedin-dark.png"><img src="images/link-linkedin-light.png" height="34" alt="LinkedIn"></picture></a>
+  <a href="https://lore-site-2g6.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="images/link-lore-dark.png"><img src="images/link-lore-light.png" height="34" alt="Lore website"></picture></a>
+  <a href="https://hyperpane-site.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="images/link-hyperpane-dark.png"><img src="images/link-hyperpane-light.png" height="34" alt="Hyperpane website"></picture></a>
+</p>
+
 Hi, I'm Cosmin, a software engineer in Valencia. I've always had a huge passion for technology. It started when I was a little kid playing GTA Vice City on an old PC, and then inspecting elements on web pages and feeling like a hacker hahaha. Then came Minecraft and modding, and that's when I decided to take a look at Java and programming by myself. It was tough, but some of the small things I did were cool.
 
 After that I studied hardware first, and got even more curious about how a PC works, not only the software but how the hardware interacts with it. Then I studied web development, and that's when it all took off: my first APIs, my first UIs, and users interacting with them. In my first job I found out how big and complex, but interesting, it is to build software of any kind, not just back end.
