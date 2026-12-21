@@ -6,9 +6,10 @@
 </picture>
 
 <p>
-  <a href="https://www.linkedin.com/in/cosmin-chirila-5b5341258"><picture><source media="(prefers-color-scheme: dark)" srcset="images/link-linkedin-dark.png"><img src="images/link-linkedin-light.png" height="34" alt="LinkedIn"></picture></a>
-  <a href="https://lore-site-2g6.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="images/link-lore-dark.png"><img src="images/link-lore-light.png" height="34" alt="Lore website"></picture></a>
-  <a href="https://hyperpane-site.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="images/link-hyperpane-dark.png"><img src="images/link-hyperpane-light.png" height="34" alt="Hyperpane website"></picture></a>
+  <a href="https://www.linkedin.com/in/cosmin-chirila-5b5341258"><picture><source media="(prefers-color-scheme: dark)" srcset="images/link-linkedin-dark.png"><img src="images/link-linkedin-light.png" height="42" alt="LinkedIn"></picture></a>
+  <a href="https://x.com/xKolosus"><picture><source media="(prefers-color-scheme: dark)" srcset="images/link-x-dark.png"><img src="images/link-x-light.png" height="42" alt="X: xKolosus"></picture></a>
+  <a href="https://lore-site-2g6.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="images/link-lore-dark.png"><img src="images/link-lore-light.png" height="42" alt="Lore website"></picture></a>
+  <a href="https://hyperpane-site.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="images/link-hyperpane-dark.png"><img src="images/link-hyperpane-light.png" height="42" alt="Hyperpane website"></picture></a>
 </p>
 
 Hi, I'm Cosmin, a software engineer in Valencia. I've always had a huge passion for technology. It started when I was a little kid playing GTA Vice City on an old PC, and then inspecting elements on web pages and feeling like a hacker hahaha. Then came Minecraft and modding, and that's when I decided to take a look at Java and programming by myself. It was tough, but some of the small things I did were cool.
