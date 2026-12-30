@@ -27,7 +27,7 @@ The way we work has changed with LLMs, both the frontier ones and the smaller on
 
 <img src="images/lore.png" width="100%" alt="Lore answering a question about returns, with a chart and the entry the answer comes from">
 
-In a small test with Claude Haiku and Sonnet, 24 of 24 answers were right with Lore, and 16 of 24 with the same knowledge in a docs folder. [Here's how I measured it](https://lore.kolosus.dev/measured/).
+In a small test with Claude Haiku and Sonnet, 24 of 24 answers were right with Lore, for about half the tokens of a docs folder with the same knowledge, which got 23. [Here's how I measured it](https://lore.kolosus.dev/measured/).
 
 ## [Hyperpane](https://hyperpane.kolosus.dev)
 
